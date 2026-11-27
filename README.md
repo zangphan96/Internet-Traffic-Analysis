@@ -1,6 +1,6 @@
 # Internet Traffic Analysis
 
-Coursework from an Internet traffic measurement and analysis course (2023–2024). Each lab folder holds the Jupyter notebooks for its tasks and a report (PDF/DOCX). Most labs also include a `scripts.zip`, which is a bundled copy of that lab's notebooks.
+Coursework from an Internet traffic measurement and analysis course (2023–2024). Each lab folder holds the Jupyter notebooks for its tasks and a report (PDF/DOCX).
 
 The work covers passive and active network measurement, flow analysis, statistical modelling of traffic, sampling, and machine-learning-based traffic classification.
 
